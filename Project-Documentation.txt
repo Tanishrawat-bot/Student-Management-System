@@ -1,0 +1,33 @@
+STUDENT MANAGEMENT SYSTEM
+=========================
+
+1. INTRODUCTION
+This project is a simple Student Management System developed using Java.
+It helps manage basic student information through a menu-driven program.
+
+2. OBJECTIVES
+- Add student records
+- View student records
+- Search for a student
+- Delete a student
+- Manage student information easily
+
+3. TECHNOLOGY USED
+Programming Language: Java
+Concepts Used: Classes, Objects, ArrayList, Scanner, Loops and Switch Case
+
+4. FEATURES
+- Add Student
+- View Students
+- Search Student
+- Delete Student
+- Exit
+
+5. HOW IT WORKS
+The program displays a menu to the user.
+The user selects an option and enters the required student information.
+The system then performs the selected operation.
+
+6. CONCLUSION
+The Student Management System demonstrates the basic concepts of
+Java programming and object-oriented programming.
